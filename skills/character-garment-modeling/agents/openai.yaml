@@ -1,4 +1,13 @@
 interface:
-  display_name: "人物与服装 3D 建模"
-  short_description: "面向高质量游戏3D资产的人物与服装 3D 建模工作流、几何结构、材质及验收规范"
-  default_prompt: "使用 $character-garment-modeling 制作或检查符合目标项目要求的高品质3D游戏资产。"
+  display_name: 人物与服装 3D 建模
+  short_description: 主动生成多视角技术参考，参数化人体与服装拟合、区域误差自我矫正及复验
+  default_prompt: 使用 $character-garment-modeling 制作高质量 3D 人物与服装，主动生成并验收拟合所需的技术参考图，执行参数化数值优化与分区域自我矫正，复验实际导出网格。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
