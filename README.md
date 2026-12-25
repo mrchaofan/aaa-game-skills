@@ -30,7 +30,8 @@
 | Skill | 内容 |
 |---|---|
 | [game-vehicle-modeling](skills/game-vehicle-modeling/SKILL.md) | 汽车工业曲面、钣金分件、灯具、机械结构、内外饰 |
-| [character-garment-modeling](skills/character-garment-modeling/SKILL.md) | 人物解剖、服装、跨体型适配、蒙皮与变形 |
+| [character-garment-modeling](skills/character-garment-modeling/SKILL.md) | 参数化人体、解剖约束、四边形拓扑、细分曲面、雕刻、独立服装及蒙皮 |
+| [hair-fur-modeling](skills/hair-fur-modeling/SKILL.md) | 参数化导向曲线、程序化发丝/Groom、毛皮、发片及 LOD、绑定和仿真 |
 | [creature-animal-modeling](skills/creature-animal-modeling/SKILL.md) | 动物与原创生物、皮毛羽鳞、可变形拓扑 |
 | [architecture-modeling](skills/architecture-modeling/SKILL.md) | 建筑结构、模块、门窗、楼层与室内外 |
 | [prop-modeling](skills/prop-modeling/SKILL.md) | 通用物品、日用道具、硬表面及交互部件 |
