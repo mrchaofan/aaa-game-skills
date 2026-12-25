@@ -1,0 +1,4 @@
+interface:
+  display_name: "物理材质与纹理资产制作"
+  short_description: "面向高质量游戏3D资产的物理材质与纹理资产制作工作流、几何结构、材质及验收规范"
+  default_prompt: "使用 $pbr-material-authoring 制作或检查符合目标项目要求的高品质3D游戏资产。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞机与飞行器建模"
+  short_description: "面向高质量游戏3D资产的飞机与飞行器建模工作流、几何结构、材质及验收规范"
+  default_prompt: "使用 $aircraft-modeling 制作或检查符合目标项目要求的高品质3D游戏资产。"
