@@ -1,0 +1,4 @@
+interface:
+  display_name: "真实头发与毛发 3D 建模"
+  short_description: "以导向曲线生成写实发丝，并按游戏预算交付发片、毛发网格及仿真配置"
+  default_prompt: "使用 $hair-fur-modeling 按参考图制作可编辑的写实发型，保留头皮绑定、Groom 曲线及可用的游戏 LOD，并验证实际渲染。"
