@@ -1,4 +1,4 @@
 interface:
   display_name: "AAA 游戏车辆 3D 建模"
-  short_description: "面向高质量游戏3D资产的AAA 游戏车辆 3D 建模工作流、几何结构、材质及验收规范"
-  default_prompt: "使用 $game-vehicle-modeling 制作或检查符合目标项目要求的高品质3D游戏资产。"
+  short_description: "参数化工业曲面、参考图数值拟合与迭代优化、几何分件和 AAA 游戏车辆验收"
+  default_prompt: "使用 $game-vehicle-modeling 根据参考图或原创设计，以参数化曲面为源，通过真实渲染、数值拟合及持续迭代优化，制作可交互的 AAA 游戏车辆 3D 资产。"
